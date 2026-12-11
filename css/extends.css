@@ -1,11 +1,11 @@
-@import './variables.css?v=20261211h';
-@import './globals.css?v=20261211h';
+@import './variables.css?v=20261211i';
+@import './globals.css?v=20261211i';
 
-@import './components/navbar.css?v=20261211h';
-@import './components/header.css?v=20261211h';
-@import './components/about.css?v=20261211h';
-@import './components/skills.css?v=20261211h';
-@import './components/projects.css?v=20261211h';
-@import './components/footer.css?v=20261211h';
-@import './components/dark-mode.css?v=20261211h';
-@import './components/botao.dark.css?v=20261211h';
+@import './components/navbar.css?v=20261211i';
+@import './components/header.css?v=20261211i';
+@import './components/about.css?v=20261211i';
+@import './components/skills.css?v=20261211i';
+@import './components/projects.css?v=20261211i';
+@import './components/footer.css?v=20261211i';
+@import './components/dark-mode.css?v=20261211i';
+@import './components/botao.dark.css?v=20261211i';

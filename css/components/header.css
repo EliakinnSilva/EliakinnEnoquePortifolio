@@ -82,3 +82,17 @@ header .header__right .header__image .lucas {
     display: none;
   }
 }
+
+/* Foto do setup: retangular, cantos arredondados */
+header .header__right .header__image .lucas {
+  border-radius: 1rem;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  width: 100%;
+}
+
+@media only screen and (max-width: 768px) {
+  header .header__right .header__image {
+    max-width: 44rem;
+  }
+}
