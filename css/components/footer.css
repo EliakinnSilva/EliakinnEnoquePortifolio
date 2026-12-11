@@ -38,3 +38,9 @@ footer .footer__content .footer__copyright {
   display: inline-block;
   padding: 1rem;
 }
+
+.contact__github {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+}

@@ -24,7 +24,6 @@ Site com uma página para cada seção — Início (`index.html`), Sobre (`sobre
 
 - Instagram: https://www.instagram.com/eliakinnenoque/
 - LinkedIn: https://www.linkedin.com/in/eliakinnenoque/
-- E-mail: eliakinnenoque@gmail.com
 
 ## Licença
 
