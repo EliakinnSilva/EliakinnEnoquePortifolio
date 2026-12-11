@@ -99,3 +99,28 @@
     font-size: 1.8rem;
   }
 }
+
+.navbar .navbar__home {
+  display: inline-flex;
+  align-items: center;
+  color: var(--primary-color);
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.navbar .navbar__home:hover {
+  color: var(--tertiary-color);
+}
+
+.navbar .navbar__home svg {
+  width: 2.4rem;
+  height: 2.4rem;
+  display: block;
+}
+
+@media only screen and (max-width: 425px) {
+  .navbar .navbar__logo {
+    font-size: 1.6rem;
+  }
+}

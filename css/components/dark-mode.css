@@ -129,3 +129,11 @@ body.dark-mode .icon-moon {
 body.dark-mode .navbar .navbar__logo {
   color: #f3f6fb;
 }
+
+body.dark-mode .navbar .navbar__home {
+  color: #f3f6fb;
+}
+
+body.dark-mode .navbar .navbar__home:hover {
+  color: var(--tertiary-color);
+}
