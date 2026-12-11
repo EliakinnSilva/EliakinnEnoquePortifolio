@@ -137,3 +137,10 @@ body.dark-mode .navbar .navbar__home {
 body.dark-mode .navbar .navbar__home:hover {
   color: var(--tertiary-color);
 }
+
+/* Ícones pretos ficam brancos no modo escuro */
+body.dark-mode .navbar .navbar__mobile .burguer,
+body.dark-mode .about .about__left ul li a img,
+body.dark-mode .contact__social a img {
+  filter: invert(1);
+}

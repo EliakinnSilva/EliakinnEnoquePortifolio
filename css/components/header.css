@@ -58,3 +58,27 @@ header .header__right .header__image .background {
     margin: 2rem auto 4rem;
   }
 }
+
+/* Foto redonda, sem corte estranho nem moldura vazando no celular */
+header .header__right .header__image .lucas {
+  border-radius: 50%;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+}
+
+@media only screen and (max-width: 768px) {
+  header .header__right .header__image {
+    max-width: 34rem;
+    margin: 0 auto;
+  }
+
+  header .header__right .header__image .lucas {
+    width: 100%;
+    min-width: 0;
+  }
+
+  header .header__right .header__image::after,
+  header .header__right .header__image .background {
+    display: none;
+  }
+}
