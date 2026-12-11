@@ -1,14 +1,19 @@
-function toggleDarkMode() {
-  const body = document.body;
-  body.classList.toggle("dark-mode");
+const darkModeToggle = document.getElementById('dark-mode-toggle');
 
-  // Armazenar a preferência no localStorage
-  localStorage.setItem('darkMode', body.classList.contains('dark-mode'));
+function applyDarkMode(enabled) {
+  document.body.classList.toggle('dark-mode', enabled);
+  if (darkModeToggle) {
+    darkModeToggle.checked = enabled;
+  }
+  localStorage.setItem('darkMode', enabled);
 }
 
-// Verificar a preferência armazenada ao carregar a página
-window.onload = function() {
-  if (localStorage.getItem('darkMode') === 'true') {
-    document.body.classList.add('dark-mode');
-  }
-};
+// Restaurar a preferência salva ao carregar a página
+applyDarkMode(localStorage.getItem('darkMode') === 'true');
+
+// Ligar o interruptor da navbar ao modo escuro
+if (darkModeToggle) {
+  darkModeToggle.addEventListener('change', function () {
+    applyDarkMode(this.checked);
+  });
+}
