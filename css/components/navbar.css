@@ -78,3 +78,24 @@
     text-align: center;
   }
 }
+
+.navbar .navbar__content {
+  align-items: center;
+}
+
+.navbar .navbar__logo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  white-space: nowrap;
+}
+
+@media only screen and (max-width: 768px) {
+  .navbar .navbar__content {
+    padding: 1.5rem 2rem;
+  }
+
+  .navbar .navbar__logo {
+    font-size: 1.8rem;
+  }
+}

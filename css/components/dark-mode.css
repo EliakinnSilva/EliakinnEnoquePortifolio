@@ -109,3 +109,23 @@ body.dark-mode .icon-moon {
   color: var(--tertiary-color);
   font-weight: 700;
 }
+
+.navbar__dark-mode {
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+.dark-mode-icon {
+  flex-shrink: 0;
+}
+
+.dark-mode-icon svg {
+  width: 2.2rem;
+  height: 2.2rem;
+  display: block;
+}
+
+body.dark-mode .navbar .navbar__logo {
+  color: #f3f6fb;
+}
