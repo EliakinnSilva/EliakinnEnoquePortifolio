@@ -124,3 +124,10 @@
     font-size: 1.6rem;
   }
 }
+
+@media only screen and (max-width: 768px) {
+  /* Menu hambúrguer no canto superior esquerdo */
+  .navbar .navbar__content .navbar__mobile {
+    order: -1;
+  }
+}
