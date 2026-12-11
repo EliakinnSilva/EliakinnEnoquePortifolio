@@ -1,9 +1,68 @@
-body.dark-mode {
-  background-color: #222;
-  color: #fff;
+/* Modo escuro: ativado pela classe .dark-mode no <body>,
+   alternada pelo interruptor da navbar (Js/dark-mode.js) */
+
+body,
+.navbar,
+.skills,
+footer {
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-/* Other elements with dark mode styles */
-.dark-mode h1 {
-  color: #ccc;
+body.dark-mode {
+  background-color: #0b1220;
+  color: #e8eaf2;
+}
+
+body.dark-mode h1,
+body.dark-mode .secondary-title {
+  color: #f3f6fb;
+}
+
+body.dark-mode .tertiary-title {
+  color: #dbe2f4;
+}
+
+body.dark-mode .navbar {
+  background-color: #0f2137;
+}
+
+body.dark-mode .navbar.active {
+  box-shadow: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode .navbar .navbar__content .navbar__links a {
+  color: #e8eaf2;
+}
+
+body.dark-mode .navbar .navbar__content .navbar__links a:hover {
+  color: var(--tertiary-color);
+}
+
+body.dark-mode
+  .navbar
+  .navbar__content
+  .navbar__mobile.active
+  .mobile__links {
+  background-color: #0f2137;
+  box-shadow: 0 0.4rem 0.5rem rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode .skills,
+body.dark-mode footer {
+  background-color: #111a2e;
+}
+
+body.dark-mode .skills .skills__content ul li .image-container {
+  background-color: #1c2942;
+  box-shadow: 0 0.4rem 1rem rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .btn.btn-primary {
+  background-color: var(--tertiary-color);
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+body.dark-mode .projects ul li .projects__info a {
+  color: var(--tertiary-color);
 }
