@@ -6,13 +6,18 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
       name="description"
       content="Portfólio de Eliakinn Enoque, profissional de TI com formação em Sistemas para Internet, pós-graduação em Gestão de TI e foco em infraestrutura, suporte, redes e segurança da informação."
     />
     <!-- title -->
     <title>Projetos | Eliakinn Enoque</title>
     <!-- CSS -->
-    <link rel="stylesheet" href="css/extends.css?v=20261211d" />
+    <link rel="stylesheet" href="css/extends.css?v=20261211e" />
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,12 +27,7 @@
     />
   </head>
   <body>
-    <!-- Aplicar o modo escuro salvo antes de desenhar o resto da página -->
-    <script>
-      if (localStorage.getItem('darkMode') === 'true') {
-        document.body.classList.add('dark-mode');
-      }
-    </script>
+    <script src="Js/theme-init.js"></script>
     <!-- navbar -->
     <nav class="navbar">
       <div class="navbar__content max-width mb-0">
@@ -95,7 +95,7 @@
               atualização e exclusão de funcionários, com banco de dados
               SQLite e dashboard de exemplo.
             </p>
-            <a href="https://github.com/EliakinnSilva/sistema-gestao-funcionarios">Leia mais &rarr;</a>
+            <a href="https://github.com/EliakinnSilva/sistema-gestao-funcionarios" rel="noopener noreferrer">Leia mais &rarr;</a>
           </div>
         </li>
         <li class="projects__reversed-list">
@@ -109,7 +109,7 @@
               learning (MobileNetV2) e reconhecimento de usuários em tempo
               real, em Python com OpenCV e TensorFlow.
             </p>
-            <a href="https://github.com/EliakinnSilva/visaocomputacional">Leia mais &rarr;</a>
+            <a href="https://github.com/EliakinnSilva/visaocomputacional" rel="noopener noreferrer">Leia mais &rarr;</a>
           </div>
         </li>
         <li>
@@ -123,7 +123,7 @@
               keylogger captura dados e, principalmente, como se proteger
               desse tipo de ataque.
             </p>
-            <a href="https://github.com/EliakinnSilva/Simulando-um-Malware-de-Captura-de-Dados-Simples-em-Python-e-Aprendendo-a-se-Proteger">Leia mais &rarr;</a>
+            <a href="https://github.com/EliakinnSilva/Simulando-um-Malware-de-Captura-de-Dados-Simples-em-Python-e-Aprendendo-a-se-Proteger" rel="noopener noreferrer">Leia mais &rarr;</a>
           </div>
         </li>
       </ul>

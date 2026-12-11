@@ -6,13 +6,18 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
       name="description"
       content="Portfólio de Eliakinn Enoque, profissional de TI com formação em Sistemas para Internet, pós-graduação em Gestão de TI e foco em infraestrutura, suporte, redes e segurança da informação."
     />
     <!-- title -->
     <title>Contato | Eliakinn Enoque</title>
     <!-- CSS -->
-    <link rel="stylesheet" href="css/extends.css?v=20261211d" />
+    <link rel="stylesheet" href="css/extends.css?v=20261211e" />
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,12 +27,7 @@
     />
   </head>
   <body>
-    <!-- Aplicar o modo escuro salvo antes de desenhar o resto da página -->
-    <script>
-      if (localStorage.getItem('darkMode') === 'true') {
-        document.body.classList.add('dark-mode');
-      }
-    </script>
+    <script src="Js/theme-init.js"></script>
     <!-- navbar -->
     <nav class="navbar">
       <div class="navbar__content max-width mb-0">
@@ -76,7 +76,7 @@
 
     <!-- Contato -->
     <section id="contact" class="max-width">
-      <div class="footer__content max-width mb-0" style="text-align: center">
+      <div class="footer__content contact__content max-width mb-0">
         <h2 class="secondary-title mb-s">Vamos conversar?</h2>
         <p class="mb-m">
           Ficarei feliz em saber mais sobre seus projetos e como podemos
@@ -86,14 +86,14 @@
           <span class="mb-m">eliakinnenoque@gmail.com</span>
           <span>81 99709-6592</span>
         </div>
-        <ul class="mb-l">
-          <li style="display: inline-block">
-            <a href="https://www.instagram.com/eliakinnenoque/"
+        <ul class="contact__social mb-l">
+          <li>
+            <a href="https://www.instagram.com/eliakinnenoque/" rel="noopener noreferrer"
               ><img src="assets/instagram.svg" alt="Instagram"
             /></a>
           </li>
-          <li style="display: inline-block">
-            <a href="https://www.linkedin.com/in/eliakinnenoque/"
+          <li>
+            <a href="https://www.linkedin.com/in/eliakinnenoque/" rel="noopener noreferrer"
               ><img src="assets/linkedin.svg" alt="Linkedin"
             /></a>
           </li>
