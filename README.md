@@ -6,7 +6,7 @@ Portfólio pessoal de Eliakinn Enoque, Analista de TI com foco em infraestrutura
 
 ## Sobre
 
-Página única com as seções Início, Sobre, Habilidades, Projetos e Contato, com modo escuro e menu mobile.
+Site com uma página para cada seção — Início (`index.html`), Sobre (`sobre.html`), Habilidades (`habilidades.html`), Projetos (`projetos.html`) e Contato (`contato.html`) — com modo escuro (interruptor com sol e lua na navbar, preferência salva no navegador) e menu mobile.
 
 ## Tecnologias
 

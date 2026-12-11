@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <!-- Meta tags -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio de Eliakinn Enoque, profissional de TI com formação em Sistemas para Internet, pós-graduação em Gestão de TI e foco em infraestrutura, suporte, redes e segurança da informação."
+    />
+    <!-- title -->
+    <title>Sobre | Eliakinn Enoque</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/extends.css" />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Aplicar o modo escuro salvo antes de desenhar o resto da página -->
+    <script>
+      if (localStorage.getItem('darkMode') === 'true') {
+        document.body.classList.add('dark-mode');
+      }
+    </script>
+    <!-- navbar -->
+    <nav class="navbar">
+      <div class="navbar__content max-width mb-0">
+        <a href="index.html"></a>
+        <ul class="navbar__links">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html" class="active">Sobre</a></li>
+          <li><a href="habilidades.html">Habilidades</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+        <div class="navbar__mobile">
+          <img src="assets/menu.svg" alt="menu" class="burguer" />
+          <ul class="mobile__links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="habilidades.html">Habilidades</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div class="navbar__dark-mode">
+          <span class="dark-mode-icon icon-sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+          </span>
+          <label class="switch" title="Alternar modo escuro">
+            <input type="checkbox" id="dark-mode-toggle" aria-label="Alternar modo escuro" />
+            <span class="slider round"></span>
+          </label>
+          <span class="dark-mode-icon icon-moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Sobre -->
+    <section id="about" class="about max-width">
+      <div class="about__left">
+        <h2 class="secondary-title">Além do código: quem sou eu?</h2>
+        <p>
+          Que tal se conectar comigo nas redes sociais abaixo e saber mais
+          sobre meu trabalho?
+        </p>
+        <ul>
+          <li>
+            <a href="https://www.instagram.com/eliakinnenoque/"
+              ><img src="assets/instagram.svg" alt="Instagram"
+            /></a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/eliakinnenoque/"
+              ><img src="assets/linkedin.svg" alt="Linkedin"
+            /></a>
+          </li>
+        </ul>
+      </div>
+      <div class="about__right">
+        <h3 class="tertiary-title mb-m">
+          Tecnologia e gestão: minha trajetória
+        </h3>
+        <p>
+          Sou profissional de Tecnologia da Informação, com formação superior
+          em Sistemas para Internet pela Faculdade Imaculada Conceição do
+          Recife (FICR) e pós-graduação em Gestão da Tecnologia da
+          Informação pela FACUMINAS.
+        </p>
+        <p>
+          Minha trajetória começou em julho de 2021, na Provider, como
+          Operador de Telemarketing na Central 135 do INSS. Em fevereiro de
+          2024 assumi a função de Supervisor Operacional, com liderança de
+          equipes, indicadores de desempenho e melhoria contínua, e também
+          atuei como Analista Operacional de TI em caráter interino.
+          Atualmente sou Supervisor de Operações na Plansul.
+        </p>
+        <p>
+          Meu objetivo é continuar evoluindo em Tecnologia da Informação,
+          especialmente em infraestrutura, suporte técnico, redes e gestão
+          de TI, integrando minha experiência operacional e capacidade de
+          liderança ao conhecimento técnico.
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <div class="footer__content max-width mb-0">
+        <p class="footer__copyright">
+          © 2026 Eliakinn Enoque. Todos os direitos reservados.
+        </p>
+      </div>
+    </footer>
+    <!-- scripts -->
+    <script src="Js/index.js"></script>
+    <script src="Js/dark-mode.js"></script>
+  </body>
+</html>

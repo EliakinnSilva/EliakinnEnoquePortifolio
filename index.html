@@ -22,33 +22,49 @@
     />
   </head>
   <body>
+    <!-- Aplicar o modo escuro salvo antes de desenhar o resto da página -->
+    <script>
+      if (localStorage.getItem('darkMode') === 'true') {
+        document.body.classList.add('dark-mode');
+      }
+    </script>
     <!-- navbar -->
     <nav class="navbar">
       <div class="navbar__content max-width mb-0">
-        <a href="/"></a>
+        <a href="index.html"></a>
         <ul class="navbar__links">
-          <li><a href="#header">Início</a></li>
-          <li><a href="#about">Sobre</a></li>
-          <li><a href="#skills">Habilidades</a></li>
-          <li><a href="#projects">Projetos</a></li>
-          <li><a href="#footer">Contato</a></li>
+          <li><a href="index.html" class="active">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="habilidades.html">Habilidades</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="contato.html">Contato</a></li>
         </ul>
         <div class="navbar__mobile">
           <img src="assets/menu.svg" alt="menu" class="burguer" />
           <ul class="mobile__links">
-            <li><a href="#header">Início</a></li>
-            <li><a href="#about">Sobre</a></li>
-            <li><a href="#skills">Habilidades</a></li>
-            <li><a href="#projects">Projetos</a></li>
-            <li><a href="#footer">Contato</a></li>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="habilidades.html">Habilidades</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="contato.html">Contato</a></li>
           </ul>
         </div>
         <div class="navbar__dark-mode">
-          <label class="switch">
-            <input type="checkbox" id="dark-mode-toggle" />
+          <span class="dark-mode-icon icon-sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+          </span>
+          <label class="switch" title="Alternar modo escuro">
+            <input type="checkbox" id="dark-mode-toggle" aria-label="Alternar modo escuro" />
             <span class="slider round"></span>
           </label>
-          <span class="dark-mode-label"></span>
+          <span class="dark-mode-icon icon-moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </span>
         </div>
       </div>
     </nav>
@@ -64,7 +80,7 @@
           técnico e experiência em liderança de equipes para resolver
           problemas e otimizar processos.
         </p>
-        <a href="#about" class="btn btn-primary">Saiba Mais!</a>
+        <a href="sobre.html" class="btn btn-primary">Saiba Mais!</a>
       </div>
       <div class="header__right">
         <div class="header__image">
@@ -74,186 +90,9 @@
       </div>
     </header>
 
-    <!-- Sobre -->
-    <section id="about" class="about max-width">
-      <div class="about__left">
-        <h2 class="secondary-title">Além do código: quem sou eu?</h2>
-        <p>
-          Que tal se conectar comigo nas redes sociais abaixo e saber mais
-          sobre meu trabalho?
-        </p>
-        <ul>
-          <li>
-            <a href="https://www.instagram.com/eliakinnenoque/"
-              ><img src="assets/instagram.svg" alt="Instagram"
-            /></a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/in/eliakinnenoque/"
-              ><img src="assets/linkedin.svg" alt="Linkedin"
-            /></a>
-          </li>
-        </ul>
-      </div>
-      <div class="about__right">
-        <h3 class="tertiary-title mb-m">
-          Tecnologia e gestão: minha trajetória
-        </h3>
-        <p>
-          Sou profissional de Tecnologia da Informação, com formação superior
-          em Sistemas para Internet pela Faculdade Imaculada Conceição do
-          Recife (FICR) e pós-graduação em Gestão da Tecnologia da
-          Informação pela FACUMINAS.
-        </p>
-        <p>
-          Minha trajetória começou em julho de 2021, na Provider, como
-          Operador de Telemarketing na Central 135 do INSS. Em fevereiro de
-          2024 assumi a função de Supervisor Operacional, com liderança de
-          equipes, indicadores de desempenho e melhoria contínua, e também
-          atuei como Analista Operacional de TI em caráter interino.
-          Atualmente sou Supervisor de Operações na Plansul.
-        </p>
-        <p>
-          Meu objetivo é continuar evoluindo em Tecnologia da Informação,
-          especialmente em infraestrutura, suporte técnico, redes e gestão
-          de TI, integrando minha experiência operacional e capacidade de
-          liderança ao conhecimento técnico.
-        </p>
-      </div>
-    </section>
-
-    <!-- habilidades -->
-    <section id="skills" class="skills">
-      <div class="skills__content max-width">
-        <h2 class="tertiary-title">Minha caixinha de ferramentas</h2>
-        <p class="description">
-          Descubra as habilidades e ferramentas que domino e que me permitem
-          criar soluções criativas e funcionais.
-        </p>
-        <ul>
-          <li class="skills__item">
-            <div class="image-container">
-              <img src="assets/notebook.png" alt="Infraestrutura e suporte" />
-            </div>
-            <h3>Infraestrutura e Suporte</h3>
-            <p>
-              Infraestrutura de TI, suporte técnico e administração de
-              ambientes Windows e Linux.
-            </p>
-          </li>
-          <li class="skills__item">
-            <div class="image-container">
-              <img src="assets/phone.png" alt="Redes, Windows e Linux" />
-            </div>
-            <h3>Redes, Windows e Linux</h3>
-            <p>
-              Redes de computadores, administração de ambientes Windows e
-              Linux e bancos de dados.
-            </p>
-          </li>
-          <li class="skills__item">
-            <div class="image-container">
-              <img src="assets/files.png" alt="Segurança da Informação" />
-            </div>
-            <h3>Segurança da Informação</h3>
-            <p>
-              Boas práticas de segurança, proteção de dados e conscientização
-              contra golpes e phishing.
-            </p>
-          </li>
-          <li class="skills__item">
-            <div class="image-container">
-              <img src="assets/colors.png" alt="Gestão de TI e Liderança" />
-            </div>
-            <h3>Gestão de TI e Liderança</h3>
-            <p>
-              Liderança de equipes, indicadores de desempenho, qualidade
-              operacional e melhoria contínua de processos.
-            </p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Projetos -->
-    <section id="projects" class="projects max-width">
-      <div class="projects__content">
-        <h2 class="secondary-title">Projetos em Destaque</h2>
-        <p>
-          De ideias abstratas a projetos bem-sucedidos, aqui estão alguns dos
-          meus trabalhos mais recentes
-        </p>
-      </div>
-      <ul>
-        <li>
-          <div class="image">
-            <img src="assets/task-manager.png" alt="Sistema de gestão de funcionários" />
-          </div>
-          <div class="projects__info">
-            <h3 class="tertiary-title">Sistema de Gestão de Funcionários</h3>
-            <p>
-              Sistema em Python com interface gráfica para cadastro, consulta,
-              atualização e exclusão de funcionários, com banco de dados
-              SQLite e dashboard de exemplo.
-            </p>
-            <a href="https://github.com/EliakinnSilva/sistema-gestao-funcionarios">Leia mais &rarr;</a>
-          </div>
-        </li>
-        <li class="projects__reversed-list">
-          <div class="image">
-            <img src="assets/notebook.png" alt="Visão computacional" />
-          </div>
-          <div class="projects__info">
-            <h3 class="tertiary-title">Reconhecimento Facial com Visão Computacional</h3>
-            <p>
-              Captura de imagens pela webcam, treinamento com transfer
-              learning (MobileNetV2) e reconhecimento de usuários em tempo
-              real, em Python com OpenCV e TensorFlow.
-            </p>
-            <a href="https://github.com/EliakinnSilva/visaocomputacional">Leia mais &rarr;</a>
-          </div>
-        </li>
-        <li>
-          <div class="image">
-            <img src="assets/files.png" alt="Segurança da informação" />
-          </div>
-          <div class="projects__info">
-            <h3 class="tertiary-title">Simulando um Malware de Captura de Dados</h3>
-            <p>
-              Estudo prático de segurança da informação em Python: como um
-              keylogger captura dados e, principalmente, como se proteger
-              desse tipo de ataque.
-            </p>
-            <a href="https://github.com/EliakinnSilva/Simulando-um-Malware-de-Captura-de-Dados-Simples-em-Python-e-Aprendendo-a-se-Proteger">Leia mais &rarr;</a>
-          </div>
-        </li>
-      </ul>
-    </section>
-
     <!-- Footer -->
     <footer id="footer">
       <div class="footer__content max-width mb-0">
-        <h2 class="tertiary-title mb-s">Vamos conversar?</h2>
-        <p class="mb-m">
-          Ficarei feliz em saber mais sobre seus projetos e como podemos
-          trabalhar juntos para torná-los realidade.
-        </p>
-        <div class="footer__contact mb-m">
-          <span class="mb-m">eliakinnenoque@gmail.com</span>
-          <span>81 99709-6592</span>
-        </div>
-        <ul class="mb-l">
-          <li>
-            <a href="https://www.instagram.com/eliakinnenoque/"
-              ><img src="assets/instagram.svg" alt="Instagram"
-            /></a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/in/eliakinnenoque/"
-              ><img src="assets/linkedin.svg" alt="Linkedin"
-            /></a>
-          </li>
-        </ul>
         <p class="footer__copyright">
           © 2026 Eliakinn Enoque. Todos os direitos reservados.
         </p>
